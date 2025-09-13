@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechTide - Web Development Excellence</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="logo-loader">
+                <div class="logo-container">
+                    <div class="logo-waves">
+                        <div class="wave wave1"></div>
+                        <div class="wave wave2"></div>
+                        <div class="wave wave3"></div>
+                    </div>
+                    <span class="logo-text-loading">TechTide</span>
+                </div>
+            </div>
+            <div class="loader-subtitle">Web Development Excellence</div>
+            <div class="loading-progress"></div>
+        </div>
+    </div>
+
+    <!-- Floating Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <div class="logo">
+                <div class="logo-icon">
+                    <div class="logo-waves">
+                        <div class="wave wave1"></div>
+                        <div class="wave wave2"></div>
+                        <div class="wave wave3"></div>
+                    </div>
+                </div>
+                <span class="logo-text">TechTide</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="mobile-menu" id="mobileMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-content">
+            <div class="hero-badge">Modern Web Development</div>
+            <h1 class="hero-title">
+                Crafting Premium <span class="gradient-text">Digital</span> Solutions
+            </h1>
+            <p class="hero-subtitle">
+                Specialized in creating cutting-edge web applications with modern frameworks, 
+                advanced animations, and optimized performance. Every project showcases 
+                technical mastery and innovative design thinking.
+            </p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i>
+                    Let's Collaborate
+                </a>
+                <a href="#skills" class="btn btn-secondary">
+                    <i class="fas fa-code"></i>
+                    View Skills
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="section-header reveal">
+            <div class="section-badge">Technical Expertise</div>
+            <h2 class="section-title">Advanced Development Skills</h2>
+            <p class="section-subtitle">
+                Proficient in modern web technologies with deep understanding of 
+                performance optimization, user experience design, and scalable architecture.
+            </p>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-card reveal stagger-1">
+                <i class="fab fa-react skill-icon"></i>
+                <h3>Frontend Development</h3>
+                <p>Expert in React, Next.js, TypeScript, and modern CSS frameworks with focus on responsive design and performance.</p>
+                <div class="skill-progress">
+                    <div class="skill-progress-bar" data-width="95"></div>
+                </div>
+            </div>
+            <div class="skill-card reveal stagger-2">
+                <i class="fas fa-server skill-icon"></i>
+                <h3>Backend Development</h3>
+                <p>Proficient in Node.js, Express, database design, and API development with security best practices.</p>
+                <div class="skill-progress">
+                    <div class="skill-progress-bar" data-width="88"></div>
+                </div>
+            </div>
+            <div class="skill-card reveal stagger-3">
+                <i class="fas fa-mobile-alt skill-icon"></i>
+                <h3>UI/UX Design</h3>
+                <p>Creating intuitive interfaces with modern design principles, accessibility standards, and user-centered approach.</p>
+                <div class="skill-progress">
+                    <div class="skill-progress-bar" data-width="92"></div>
+                </div>
+            </div>
+            <div class="skill-card reveal stagger-4">
+                <i class="fas fa-search skill-icon"></i>
+                <h3>SEO & Performance</h3>
+                <p>Advanced SEO techniques, Core Web Vitals optimization, and technical performance improvements.</p>
+                <div class="skill-progress">
+                    <div class="skill-progress-bar" data-width="90"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stats-grid">
+                <div class="stat-card reveal">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Projects Completed</div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Client Satisfaction</div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-number">98</div>
+                    <div class="stat-label">PageSpeed Score</div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Support Available</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="section-header reveal">
+            <div class="section-badge">Premium Services</div>
+            <h2 class="section-title">What We Deliver</h2>
+            <p class="section-subtitle">
+                From concept to deployment, creating digital solutions that combine 
+                aesthetic appeal with technical excellence and measurable performance.
+            </p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3>Custom Web Applications</h3>
+                <p>Full-stack development using React, Next.js, and Node.js. Building scalable, performant applications with modern architecture and clean, maintainable code.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">Next.js</span>
+                    <span class="tech-tag">TypeScript</span>
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">MongoDB</span>
+                </div>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <i class="fas fa-paint-brush"></i>
+                </div>
+                <h3>Premium UI/UX Design</h3>
+                <p>Creating stunning interfaces with advanced CSS animations, responsive design, and accessibility compliance. Focus on user experience and conversion optimization.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">Figma</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">SCSS</span>
+                    <span class="tech-tag">Framer Motion</span>
+                    <span class="tech-tag">Three.js</span>
+                </div>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h3>SEO & Performance</h3>
+                <p>Technical SEO implementation, Core Web Vitals optimization, and performance tuning. Achieving top search rankings through data-driven strategies.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">Technical SEO</span>
+                    <span class="tech-tag">Schema Markup</span>
+                    <span class="tech-tag">Analytics</span>
+                    <span class="tech-tag">Lighthouse</span>
+                    <span class="tech-tag">GTM</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="section-header reveal">
+            <div class="section-badge">Get In Touch</div>
+            <h2 class="section-title">Let's Create Something Amazing</h2>
+            <p class="section-subtitle">
+                Ready to bring your vision to life? Let's discuss your project 
+                and create a solution that exceeds expectations.
+            </p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info reveal">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Email</h4>
+                        <p><a href="mailto:techtidecorporate@gmail.com">techtidecorporate@gmail.com</a></p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Phone</h4>
+                        <p><a href="tel:+923247991484">+92 324 7991484</a></p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Website</h4>
+                        <p><a href="http://www.techtidecorporation.com" target="_blank">techtidecorporation.com</a></p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Response Time</h4>
+                        <p>Within 6 hours</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-container reveal">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service Needed</label>
+                        <select id="service" name="service" class="form-select">
+                            <option value="">Select a service</option>
+                            <option value="webapp">Web Application Development</option>
+                            <option value="design">UI/UX Design</option>
+                            <option value="seo">SEO & Performance</option>
+                            <option value="consultation">Technical Consultation</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Project Details</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project requirements, goals, and how I can help..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-paper-plane"></i>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="https://www.instagram.com/techtidecorp/" target="_blank" class="social-link" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.linkedin.com/company/techtidecorp/" target="_blank" class="social-link" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://www.facebook.com/techtidecorp/" target="_blank" class="social-link" aria-label="Facebook">
+                    <i class="fab fa-facebook"></i>
+                </a>
+            </div>
+            <p class="footer-text">&copy; 2025 TechTide. Crafting exceptional digital experiences.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
